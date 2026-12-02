@@ -44,7 +44,9 @@
   .links a.active,.links a:hover{color:var(--accent);text-decoration:none}
   .theme-btn{background:none;border:0;cursor:pointer;color:var(--text);font-size:1.05rem;padding:.2rem}
   .menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:6px;color:var(--text);padding:.25rem .55rem;cursor:pointer;font-size:1rem}
-  @media(max-width:720px){
+  .brand,.links a{white-space:nowrap}
+  @media(max-width:1000px){.links{gap:.85rem}}
+  @media(max-width:820px){
     .menu-btn{display:block}
     .links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:flex-start;background:var(--bg);border-bottom:1px solid var(--line);padding:.8rem 1.25rem;gap:.7rem}
     .links.open{display:flex}
@@ -182,6 +184,7 @@
   [data-page="cv"] .cv-item .when{font-weight:400;color:var(--muted);font-size:.92rem;padding-top:.08rem}
   [data-page="cv"] .cv-h{font-family:"Roboto Slab",serif;font-weight:400;font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .7rem;padding-bottom:.3rem;border-bottom:1px solid var(--line)}
   [data-page="cv"] section > .cv-h:first-child{margin-top:.6rem}
+  .teach-cta{margin-top:1.4rem;padding:.6rem .9rem;border-left:3px solid var(--accent);background:var(--soft)}
 </style>
 </head>
 <body>
@@ -218,6 +221,7 @@
       <li><a href="#about" class="active">about</a></li>
       <li><a href="#news">news</a></li>
       <li><a href="#publications">publications</a></li>
+      <li><a href="#teaching">teaching</a></li>
       <li><a href="#service">editorial &amp; review</a></li>
       <li><a href="#outreach">outreach</a></li>
       <li><a href="#gallery">gallery</a></li>
@@ -343,6 +347,23 @@
     </div>
     <div id="pubList"></div>
   </section>
+
+  </div>
+
+  <div class="page" data-page="teaching">
+    <header class="page-head"><h1 class="ptitle-big">teaching</h1><p class="desc">University teaching and supervision of students.</p></header>
+
+   <section>
+     <h2 class="cv-h">Teaching</h2>
+     <div class="cv-item"><div class="when">2021 – 2022</div><div class="what">Teaching assistant and examiner — <b>Advanced Remote Sensing</b><small>Course by Prof. Lorenzo Bruzzone · <a href="https://www.disi.unitn.it/">Department of Information Engineering and Computer Science</a>, <a href="https://www.unitn.it/en">University of Trento</a> · Nov–Dec 2021 and Nov–Dec 2022</small></div></div>
+     <div class="cv-item"><div class="when">2017 – 2022</div><div class="what">Examiner — <b>Sistemi di Telerilevamento</b> (Remote Sensing Systems)<small>Course by Prof. Lorenzo Bruzzone · <a href="https://www.disi.unitn.it/">Department of Information Engineering and Computer Science</a>, <a href="https://www.unitn.it/en">University of Trento</a> · Nov 2017 – Sep 2022</small></div></div>
+   </section>
+   <section>
+     <h2 class="cv-h">Students</h2>
+     <div class="cv-item"><div class="when">2017 – now</div><div class="what">Supervision of <b>more than 20 BSc and MSc theses and internships</b><small><a href="https://www.fbk.eu/en/">Fondazione Bruno Kessler</a>, Trento · since Nov 2017</small></div></div>
+     <div class="cv-item"><div class="when">2018 – now</div><div class="what">Supervision of high-school students in <b>school–work programmes</b> (<i>alternanza scuola-lavoro</i>)<small><a href="https://www.fbk.eu/en/">Fondazione Bruno Kessler</a>, Trento · every summer since 2018</small></div></div>
+     <p class="teach-cta">Looking for a thesis or an internship on radar sounding, deep learning or planetary data? <a href="mailto:edonini@fbk.eu">Drop me an email</a> with a few lines about your background and interests!</p>
+   </section>
 
   </div>
 
@@ -494,7 +515,7 @@
 
 <div class="lightbox" id="lightbox"><img alt=""><p></p></div>
 
-<footer>© 2026 Elena Donini. · Last updated: 24 November 2026, 15:55</footer>
+<footer>© 2026 Elena Donini. · Last updated: 2 December 2026, 19:48</footer>
 
 <script>
   // ---- PUBBLICAZIONI: per aggiungerne una, copia un blocco {...} e modificalo ----
